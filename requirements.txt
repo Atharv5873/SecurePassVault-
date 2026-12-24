@@ -18,7 +18,7 @@ idna==3.10
 jose==1.0.0
 packaging==25.0
 pefile==2023.2.7
-pyasn1==0.6.1
+pyasn1==0.6.5
 pycparser==2.22
 pydantic==2.11.5
 pydantic_core==2.33.2
